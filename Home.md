@@ -3,9 +3,6 @@ Please see the [Development Notes ](https://github.com/blackducksoftware/hub-bam
 
 1.0.0 - Requires Atlassian Plugin SDK version 5.0.13. You must install the SDK before you can build this version of the plugin. To build the plugin, you must do the following:
 
-Minimum requirements: 
-6.4 Atlassian JIRA
-5.10 Atlassian Bamboo
 
 1. atlas-mvn clean - This removes the target folder and its contents (if it exists), providing you with a clean workspace in which to build.
 
