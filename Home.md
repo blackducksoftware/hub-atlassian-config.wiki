@@ -16,6 +16,10 @@ https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin
 
 ## Release Notes
 
+### 1.0.1
+
+* Test connection no longer hangs in certain situation.  
+
 ### 1.0.0
 * Hub Admin configuration located in the Add-Ons section of an Atlassian product server (i.e. Bamboo or Jira)
 * Hub Admin supports configuring the Hub URL, username, and password.
