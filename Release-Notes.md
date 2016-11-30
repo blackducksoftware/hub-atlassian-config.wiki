@@ -1,5 +1,10 @@
 ## Release Notes
 
+### 1.1.0
+
+* Fixing authenticated proxies
+* Added descriptions to fields
+
 ### 1.0.1
 
 * Test connection no longer hangs in certain situation.  
