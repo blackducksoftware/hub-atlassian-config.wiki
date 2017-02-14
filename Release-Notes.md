@@ -1,5 +1,11 @@
 ## Release Notes
 
+### 2.0.0
+
+* Changed logger implementation from slf4j-simple to slf4j-log4j12 to avoid a logging implementation class conflict in hub-jira
+* Fixed an error causing Test Connection to fail the first time it was run after installation.
+* Improved error handling
+
 ### 1.1.0
 
 * Fixing authenticated proxies
